@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2 id="sarlavha">Bizning sarlavha!!</h2>
+
+    <form>
+        <div class="row">
+            <div class="inputBox">
+                <label>firstname</label>
+                <input type="text" id="firstname">
+            </div>
+
+            <div class="inputBox">
+                <label>lastname</label>
+                <input type="text" id="lastname">
+            </div>
+        </div>
+
+        <div class="inputBox">
+            <label>emailaddress</label>
+            <input type="email" id="mailadress">
+        </div>
+
+        <div class="inputBox">
+            <label>password</label>
+            <input type="text" id="password">
+        </div>
+
+        <div class="inputBox">
+            <label>repeatpassword</label>
+            <input type="text" id="repeatpass">
+        </div>
+
+        <div class="erorb">
+            <p id="errorBox" class="error"></p>
+        </div>
+
+        <label>Gender</label>
+        <div class="genderBox">
+            <button type="button" class="active">Male</button>
+            <button type="button">Female</button>
+        </div>
+
+        <button class="submitBtn" id="btn">REGISTER NOW</button>
+
+        <script src="app.js"></script>
+
+    </form>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,88 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container{
+    width: 380px;
+    background: #fff;
+    padding: 25px 35px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.container h2{
+    text-align: center;
+    background: #1e63db;
+    color: #fff;
+    padding: 10px 0;
+    border-radius: 5px;
+    margin-bottom: 20px;
+}
+
+.inputBox{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+}
+
+.label{
+    margin-bottom: 5px;
+}
+
+.inputBox input{
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    outline: none;
+}
+
+.row{
+    display: flex;
+    gap: 15px;
+}
+
+.genderBox{
+    background: #cceeff;
+    padding: 5px;
+    border-radius: 30px;
+    display: flex;
+    justify-content: space-between;
+    margin: 10px 0 20px;
+}
+
+.genderBox button{
+    width: 50%;
+    padding: 10px 0;
+    border: none;
+    border-radius: 30px;
+    background: transparent;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.genderBox .active{
+    background: #2a62f4;
+    color: #fff;
+}
+
+.submitBtn{
+    width: 100%;
+    padding: 12px;
+    background: #2a62f4;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    letter-spacing: 1px;
+}

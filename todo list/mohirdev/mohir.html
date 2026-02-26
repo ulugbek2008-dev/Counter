@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTMLda dasturlash</title>
+    <link rel="stylesheet" href="mohir.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <div class="logo">mohirdev</div>
+
+        <nav class="menu">
+            <a href="#">Asosiy</a>
+            <a href="#">Kasblar</a>
+            <a href="#">Kurslar</a>
+            <a href="#">Faollar jadvali</a>
+        </nav>
+
+        <div class="nav-right">
+            <div class="badge"> 35.5K</div>
+            <div class="badge"> 355</div>
+            <div class="profile">DR</div>
+        </div>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <div class="container">
+        <h1>HTMLda dasturlash</h1>
+        <p>Siz kursni <span id="percent">0%</span> tugatdingiz</p>
+
+        <div class="progress-container">
+            <div class="progress-bar" id="progressBar"></div>
+        </div>
+
+        <div class="buttons">
+            <button onclick="increaseProgress()">+</button>
+            <button onclick="resetProgress()">Reset</button>
+        </div>
+
+        <h2>Kurs tarkibi</h2>
+        <div class="course-info">
+            <span> 32 ta dars</span>
+            <span> 5 soat</span>
+        </div>
+    </div>
+
+    <script src="mohir.js"></script>
+</body>
+</html>

@@ -1,0 +1,115 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f2f4f7;
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+    background-color: white;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    color: #2f4f6f;
+}
+
+.menu a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+}
+
+.menu a:hover {
+    color: #2f4f6f;
+}
+
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.badge {
+    background-color: #f0f4f8;
+    padding: 8px 12px;
+    border-radius: 20px;
+    font-size: 14px;
+}
+
+.profile {
+    width: 40px;
+    height: 40px;
+    background-color: #7c3aed;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    font-weight: bold;
+}
+
+/* MAIN */
+.container {
+    width: 80%;
+    margin: 80px auto;
+}
+
+h1 {
+    font-size: 48px;
+    color: #1f2d3d;
+}
+
+p {
+    font-size: 20px;
+}
+
+.progress-container {
+    width: 100%;
+    height: 25px;
+    background-color: #dfe6ee;
+    border-radius: 20px;
+    margin: 20px 0;
+    overflow: hidden;
+}
+
+.progress-bar {
+    height: 100%;
+    width: 0%;
+    background-color: #2f4f6f;
+    border-radius: 20px;
+    transition: width 0.4s ease;
+}
+
+.buttons button {
+    padding: 10px 20px;
+    margin-right: 10px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    background-color: #2f4f6f;
+    color: white;
+    font-size: 16px;
+}
+
+.buttons button:hover {
+    background-color: #1f2d3d;
+}
+
+h2 {
+    margin-top: 50px;
+    font-size: 32px;
+}
+
+.course-info span {
+    display: inline-block;
+    margin-right: 30px;
+    font-size: 18px;
+}
